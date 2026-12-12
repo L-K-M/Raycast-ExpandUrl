@@ -61,7 +61,7 @@ jobs:
           ZAI_API_URL: https://prompt.pyramid-deliveries.ch/v1/chat/completions
           ZAI_MODEL: review-deep
           ZAI_MODEL_FAST: review-initial
-          ZAI_STREAM_FAST: 'false'
+          ZAI_STREAM_FAST: "false"
           ZAI_MAX_OUTPUT_TOKENS: 32768
           # GoodPrompt allows 30 minutes per request; 31 adds network margin.
           ZAI_REQUEST_TIMEOUT_SECONDS: 1860
